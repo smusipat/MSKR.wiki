@@ -1,0 +1,1 @@
+code for the people who went to restaurant to have a dinner and while paying the bill it will calculate your total amount and amount of tip that you would like to pay, and it also allows you to split the bill among the members who had dinner at that restaurant   
